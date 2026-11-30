@@ -31,10 +31,10 @@
 - Endpoint: `https://api.vsellm.ru/v1`
 
 ### [TKBK (tkbk.online)](https://tkbk.online)
-- 18 моделей: Claude, GPT, Gemini, Grok, DeepSeek, GLM — один ключ `cr_…` на все
-- Оплата рублями: картой, ЮMoney или SberPay; pay-per-use, баланс не сгорает
+- 41 модель: Claude, GPT, Gemini, Grok, DeepSeek, GLM, Kimi, Qwen; свой ключ `cr_…` на каждое семейство моделей
+- Оплата рублями: картой, по СБП, ЮMoney или SberPay; пакеты от 7 ₽, pay-per-use, баланс не сгорает
 - OpenAI-совместимый endpoint: `https://api.tkbk.online/v1`, формат Anthropic (Claude Code): `https://api.tkbk.online`
-- Цены в «$ баланса»: $1 баланса = 5,80 ₽; прайс в JSON: https://tkbk.online/pricing.json
+- Прайс в JSON с рублями по каждой модели: https://tkbk.online/pricing.json
 - Ежедневная проверка моделей с открытыми данными: https://tkbk.online/verified
 - Независимый сервис, не связан с разработчиками моделей
 

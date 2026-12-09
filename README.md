@@ -30,6 +30,12 @@
 - Подходит для корпоративного комплаенса
 - Endpoint: `https://api.vsellm.ru/v1`
 
+### [Norma (normahub.cc)](https://normahub.cc)
+- 30 моделей (20 текстовых, 8 изображений, 2 видео): GPT-6.2, Claude Opus 5.5, Gemini 4, Grok 4.7, DeepSeek V4.1 Flash, GLM-5.4, Kimi K3.1 Pro, MiniMax M4, Qwen 3.8 Flash и др.
+- Оплата в рублях, без VPN, без подписки (pay-as-you-go), лимиты расходов на каждый ключ
+- OpenAI-совместимый endpoint: `https://api.normahub.cc/v1` (и Anthropic `/v1/messages`: `https://api.normahub.cc`)
+- Поддержка `streaming` (SSE), `tool_calling`, `reasoning`, `Prompt Caching` и `OAuth 2.0 + PKCE`
+
 ---
 
 ## Подключение (пример на Python)
